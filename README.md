@@ -1,0 +1,1 @@
+Welcome to my Python portfolio! This repository showcases a collection of projects, assignments, exams, and personal experiments developed over four years of study. It reflects my growth in programming, problem-solving, and data science fundamentals
